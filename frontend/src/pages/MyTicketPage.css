@@ -1,0 +1,29 @@
+@media (max-width: 768px) {
+  .ticket-card {
+    flex-direction: column;   /* stack vertically */
+  }
+  .ticket-card div {
+    min-width: 100%;          /* full width sections */
+    border-left: none;        /* remove side border */
+    border-top: 1px dashed #ccc; /* add top border for QR section */
+  }
+  .ticket-card img {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ticket-card {
+    padding: 10px;
+  }
+  .ticket-card h2 {
+    font-size: 1rem;
+  }
+  .ticket-card p {
+    font-size: 0.85rem;
+  }
+  .ticket-card button {
+    width: 100%;              /* full width delete button */
+  }
+}

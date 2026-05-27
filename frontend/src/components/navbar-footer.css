@@ -1,0 +1,131 @@
+/* Navbar container */
+.nav-container {
+  display: flex;
+  justify-content: space-between;   /* left vs right items */
+  align-items: center;              /* vertical center */
+  background: linear-gradient(135deg, #4facfe, #8d44ad, pink);
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  margin: 0 auto;
+  width: 100%;                      /* full width */
+  max-width: 1200px;                /* limit on large screens */
+  box-shadow: 0 2px 8px #8d44ad98;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Left group (links like Home) */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 8rem;
+}
+
+/* Right group (user + buttons) */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* Links */
+.nav-container a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  text-shadow: 1px 1px black;
+}
+
+.nav-container a:hover {
+  color: #ffd700;
+}
+
+/* User title */
+.user-title {
+  font-weight: 600;
+  text-shadow: 1px 1px black;
+  color: antiquewhite;
+}
+
+/* Logout button */
+.logout-btn {
+  background: transparent;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  padding: 6px 12px;
+  color: black;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: black;
+  color: #4facfe;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;       /* stack items vertically */
+    align-items: center;          /* center horizontally */
+    padding: 1rem;              /* reduce padding */
+    border-radius: 20px;
+    gap: 0.3rem;     
+               /* reduce space between groups */
+  }
+
+  .nav-left,
+  .nav-right {
+    flex-direction: column;
+    gap: 0.3rem;                  /* reduce vertical spacing */
+    width: 100%;
+    align-items: center;
+  }
+
+  .nav-container a,
+  .logout-btn,
+  .user-title {
+    text-align: center;
+    margin: 0;                    /* remove extra margin */
+    padding: 2px 8px;             /* compact padding */
+  }
+}
+
+
+@media (max-width: 480px) {
+  .nav-container {
+    position: sticky;
+
+    display: flex;
+    flex-direction: row;          /* keep items in a row */
+    justify-content: center;      /* center all items */
+    align-items: center;          /* vertical center */
+    flex-wrap: nowrap;            /* prevent wrapping */
+    width: 93%;                  /* full width */
+    padding: 0.5rem;
+    border-radius: 50px;             /* flat edges for mobile */
+    box-shadow: none;
+    gap: 0.5rem;                  /* spacing between items */
+  }
+
+  .nav-left,
+  .nav-right {
+    display: flex;
+    flex-direction: row;          /* row layout */
+    align-items: center;
+    gap: 0rem;
+    flex-wrap: nowrap;            /* force single line */
+  }
+
+  .nav-container a,
+  .logout-btn,
+  .user-title {
+    font-size: 0.55rem;
+    padding: 4px 8px;
+    text-align: center;
+    white-space: nowrap;          /* prevent text breaking */
+  }
+}
+
